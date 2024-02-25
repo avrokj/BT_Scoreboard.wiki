@@ -10,7 +10,7 @@
 ## Mida soovitakse lehel kuvada?
 
 
-## ### Milline funktsionaalsus loodaval kodulehel peaks olema?
+## Milline funktsionaalsus loodaval kodulehel peaks olema?
 
 Leht kahes keeles EE ja EN
 
