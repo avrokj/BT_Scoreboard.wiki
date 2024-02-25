@@ -2,12 +2,14 @@
 
 
 ## Kes on veebilehe sihtgrupp?
-
+Treeningrühmad
+Diivanisportlased
 
 ## Mis on kodulehe eesmärk?
-
+Mängu seisude online sisestamine ja kuvamine 
 
 ## Mida soovitakse lehel kuvada?
+Mängu skoore ja statistikat
 
 
 ## Milline funktsionaalsus loodaval kodulehel peaks olema?
