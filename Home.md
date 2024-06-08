@@ -1,15 +1,9 @@
 ## Analüüs
-Kliendiga ühise laua taga arutades selgitati välja kliendi soovid ja vastavalt sellele hakati otsima
-vajaminevat tehnoloogiat, mille abil luua kliendi vajadusi rahuldav lahendus. Vana tabloo
-suutis näidata korraga ainult ühe meeskonna punkte. See oli liiga suur ja raske trennides
-kaasas kandmiseks ja patareide vahetamine oli tülikas. Samuti soovis klient, et mängudest
-jääks maha logi, mida saaks hiljem analüüsida ja mille põhjal on võimalik teha statistikat ja
-kokkuvõtteid hooaja lõpus. Logi peaks sisaldama meeskondade koosseise ja iga mängija poolt
-visatud punktide ja pealevisete arvu.
+Kliendiga ühise laua taga arutades selgitati välja kliendi soovid ja vastavalt sellele hakati otsima vajaminevat tehnoloogiat, mille abil luua kliendi vajadusi rahuldav lahendus. Vana tabloo suutis näidata korraga ainult ühe meeskonna punkte. See oli liiga suur ja raske trennides kaasas kandmiseks ja patareide vahetamine oli tülikas. Samuti soovis klient, et mängudest jääks maha logi, mida saaks hiljem analüüsida ja mille põhjal on võimalik teha statistikat ja kokkuvõtteid hooaja lõpus. Logi peaks sisaldama meeskondade koosseise ja iga mängija poolt visatud punktide ja pealevisete arvu.
 
 
 ## Kes on veebilehe sihtgrupp?
-Treeningrühmad, võistkonnad, klubid, sportlased - näha jooksvaöt tulemusi ja hiljem analüüsida.
+Treeningrühmad, võistkonnad, klubid, sportlased - näha jooksvat tulemusi ja hiljem analüüsida.
 Asjaarmastajad, sõbrad, vanemad ja diivanisportlased - soov näha tulemusi.
 
 ## Mis on eesmärk?
